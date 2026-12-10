@@ -196,7 +196,7 @@ footer{background:var(--gray-900);padding:48px 5% 28px}
   <div>
     <div class="commercial-label">Commercial &amp; Construction</div>
     <h2 class="commercial-title">Site Water When You Need It.<br>No Waiting. No Guessing.</h2>
-    <p class="commercial-sub">Construction sites, municipalities, rural properties, and contractors across Hamilton and Boone Counties rely on Indy Bulk Water for fast, reliable bulk water delivery. Our stainless steel, food-grade tank and municipal water sourcing set us apart from general bulk water operators — we're actively pursuing IDEM potable water hauler certification. Multi-load contracts, invoiced billing, and priority scheduling available.</p>
+    <p class="commercial-sub">Construction sites, municipalities, rural properties, and contractors across Hamilton and Boone Counties rely on Indy Bulk Water for fast, reliable bulk water delivery. Multi-load contracts, invoiced billing, and priority scheduling available.</p>
     <div class="commercial-use-cases">
       <div class="use-case">
         <div class="use-case-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
@@ -227,7 +227,7 @@ footer{background:var(--gray-900);padding:48px 5% 28px}
   </div>
   <div class="comm-quote-card">
     <h3>Request a Commercial Quote</h3>
-    <p>Tell us about your project and we'll respond within 2 hours during business hours.</p>
+    <p>Tell us about your project and we'll respond within 2 business hours.</p>
     <div class="form-row">
       <div class="form-two">
         <div class="form-field"><label>Company / Contractor</label><input type="text" placeholder="ABC Construction"></div>
@@ -248,16 +248,16 @@ footer{background:var(--gray-900);padding:48px 5% 28px}
         <label>Estimated volume needed</label>
         <select>
           <option value="">Select volume...</option>
-          <option>1-2 loads (up to 8,000 gal)</option>
-          <option>3-5 loads (up to 20,000 gal)</option>
-          <option>6-10 loads (up to 40,000 gal)</option>
+          <option>1-2 loads (up to 12,400 gal)</option>
+          <option>3-5 loads (up to 31,000 gal)</option>
+          <option>6-10 loads (up to 62,000 gal)</option>
           <option>10+ loads / ongoing contract</option>
         </select>
       </div>
       <div class="form-field"><label>Site address / location</label><input type="text" placeholder="Jobsite address or cross-streets"></div>
       <div class="form-field"><label>Notes (optional)</label><textarea rows="2" placeholder="Timeline, access requirements, anything else..." style="resize:vertical"></textarea></div>
-      <button class="submit-btn">Request Quote &rarr;</button>
-      <p class="form-note">We respond within 2 business hours. Volume discounts available.</p>
+      <button class="submit-btn" type="button" onclick="sendCommercialQuote(this)">Request Quote &rarr;</button>
+      <p class="form-note">Opens your email with the details filled in. Prefer to talk? Call <a href="tel:3174894647" style="color:inherit">(317) 489-4647</a>. Volume discounts available.</p>
     </div>
   </div>
 </section>
@@ -296,7 +296,7 @@ footer{background:var(--gray-900);padding:48px 5% 28px}
     <div style="padding:56px 48px;display:flex;flex-direction:column;justify-content:center">
       <div class="section-label" style="color:var(--water)">Our Truck</div>
       <div class="section-title" style="color:#fff">6,200 Gallons. One Trip.</div>
-      <p style="font-size:16px;color:rgba(255,255,255,0.7);line-height:1.7;margin-bottom:24px">Our stainless steel, food-grade tank carries up to 6,200 gallons of municipal-sourced water per load &#8212; the same water that comes out of your tap, treated to drinking water standards. We are actively pursuing IDEM potable water hauler certification, placing us in a higher standard category than general bulk water operators. We never haul anything else in this tank. Ever.</p>
+      <p style="font-size:16px;color:rgba(255,255,255,0.7);line-height:1.7;margin-bottom:24px">Our stainless steel, food-grade tank carries up to 6,200 gallons of municipal-sourced water per load &#8212; the same water that comes out of your tap, treated to drinking water standards. We never haul anything else in this tank. Ever.</p>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
         <div style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:var(--radius);padding:16px"><div style="font-size:22px;font-weight:600;color:var(--water);margin-bottom:4px">6,200</div><div style="font-size:12px;color:rgba(255,255,255,0.55)">Gallons per load</div></div>
         <div style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:var(--radius);padding:16px"><div style="font-size:22px;font-weight:600;color:var(--water);margin-bottom:4px">Municipal</div><div style="font-size:12px;color:rgba(255,255,255,0.55)">Treated drinking water</div></div>
@@ -321,7 +321,7 @@ footer{background:var(--gray-900);padding:48px 5% 28px}
     <p class="section-sub" style="margin:0 auto">Same streamlined process for residential and commercial — no phone tag, no guesswork.</p>
   </div>
   <div class="steps">
-    <div class="step"><div class="step-num">1</div><h3>Book or Request a Quote</h3><p>Residential: book online and pick a 2-hour window. Commercial: submit your project details and we respond within 2 hours.</p></div>
+    <div class="step"><div class="step-num">1</div><h3>Book or Request a Quote</h3><p>Residential: book online and pick a 2-hour window. Commercial: submit your project details and we respond within 2 business hours.</p></div>
     <div class="step"><div class="step-num">2</div><h3>We Confirm</h3><p>You get an instant confirmation and a reminder the morning of your delivery. Commercial jobs get a written quote and schedule.</p></div>
     <div class="step"><div class="step-num">3</div><h3>We Deliver</h3><p>Our driver arrives in your window, delivers clean municipal water exactly where you need it, and documents the load.</p></div>
     <div class="step"><div class="step-num">4</div><h3>Done</h3><p>Residential: balance chemicals and swim. Commercial: invoice sent same day. Volume contracts get priority scheduling.</p></div>
@@ -341,10 +341,24 @@ footer{background:var(--gray-900);padding:48px 5% 28px}
         <div class="area-chip">Geist</div><div class="area-chip">Cicero</div>
         <div class="area-chip">Sheridan</div><div class="area-chip">Lebanon</div>
       </div>
-      <p style="font-size:13px;color:var(--gray-500);margin-top:16px">Outside our primary area? Call — we accommodate commercial projects on a case-by-case basis.</p>
+      <p style="font-size:13px;color:var(--gray-500);margin-top:16px;line-height:1.6"><strong style="color:var(--navy)">What's included in the trip price:</strong> delivery within 15 road miles of Carmel, which typically covers Carmel, Westfield, Fishers, Zionsville, Geist, and most of Noblesville. Farther locations, such as Lebanon and the outer edges of Whitestown, Sheridan, and Cicero, add $4 per loaded mile beyond 15. We confirm any mileage charge before we schedule. Outside our area? Call &mdash; we take commercial projects case by case.</p>
     </div>
     <div style="background:var(--gray-100);border-radius:var(--radius-lg);border:1px solid var(--border);overflow:hidden">
       <img src="indy-bulk-water-truck.jpg" alt="Indy Bulk Water Western Star stainless water tanker" loading="lazy" style="width:100%;height:340px;object-fit:cover;display:block;border-radius:var(--radius-lg)">
+    </div>
+  </div>
+</section>
+
+<section id="access" style="background:var(--white);border-top:1px solid var(--border);padding-top:48px;padding-bottom:48px">
+  <div style="max-width:760px;margin:0 auto">
+    <div class="section-label">Before We Arrive</div>
+    <div class="section-title">Site Access Checklist</div>
+    <p class="section-sub" style="margin-bottom:24px">A loaded truck weighs roughly 40 tons. A quick check now keeps delivery day simple.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px">
+      <div style="background:var(--blue-pale);border-radius:var(--radius);padding:16px 18px"><div style="font-size:14px;font-weight:600;color:var(--navy);margin-bottom:4px">Truck parking spot</div><div style="font-size:13px;color:var(--gray-500);line-height:1.6">The truck stays on the street or a paved drive. We don't drive onto lawns, septic fields, pavers, or soft ground.</div></div>
+      <div style="background:var(--blue-pale);border-radius:var(--radius);padding:16px 18px"><div style="font-size:14px;font-weight:600;color:var(--navy);margin-bottom:4px">Overhead clearance</div><div style="font-size:13px;color:var(--gray-500);line-height:1.6">Watch for low branches, wires, and carports along the approach and where the truck parks.</div></div>
+      <div style="background:var(--blue-pale);border-radius:var(--radius);padding:16px 18px"><div style="font-size:14px;font-weight:600;color:var(--navy);margin-bottom:4px">Hose path, up to 300 ft</div><div style="font-size:13px;color:var(--gray-500);line-height:1.6">Measure from where the truck can park to the pool or tank. Leave side gates unlocked and pets inside.</div></div>
+      <div style="background:var(--blue-pale);border-radius:var(--radius);padding:16px 18px"><div style="font-size:14px;font-weight:600;color:var(--navy);margin-bottom:4px">Jobsites</div><div style="font-size:13px;color:var(--gray-500);line-height:1.6">Tell us the gate code, the site contact, and where to stage. Firm, level ground is needed for a loaded truck.</div></div>
     </div>
   </div>
 </section>
@@ -477,7 +491,7 @@ function toggleFaq(i,btn){
   <div class="booking-inner">
     <div class="section-label" style="color:var(--water)">Ready to Book</div>
     <div class="section-title">Schedule Your Delivery</div>
-    <p class="section-sub">Fill out the form and we'll reach out within the hour to confirm your window.</p>
+    <p class="section-sub">Fill out the form and we'll reach out within 2 business hours to confirm your window.</p>
     <div class="booking-form">
       <iframe src="https://api.vission.ai/widget/form/JBwWZcKhPnqlX34NZDE9" style="width:100%;height:763px;border:none;border-radius:3px" id="inline-JBwWZcKhPnqlX34NZDE9" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="Book Delivery" data-height="763" data-layout-iframe-id="inline-JBwWZcKhPnqlX34NZDE9" data-form-id="JBwWZcKhPnqlX34NZDE9" title="Book Delivery"></iframe>
       <script src="https://api.vission.ai/js/form_embed.js"></script>
@@ -512,12 +526,20 @@ function toggleFaq(i,btn){
     </div>
   </div>
   <div class="footer-bottom">
-    <p class="footer-copy">&copy; 2026 Indy Bulk Water LLC. All rights reserved.</p>
+    <p class="footer-copy">&copy; 2026 Indy Bulk Water LLC. All rights reserved. &middot; USDOT 8417959</p>
     <p class="footer-phone">Call us: (317) 489-4647</p>
   </div>
 </footer>
 
 <script>
+function sendCommercialQuote(btn){
+  var card=btn.closest('.comm-quote-card');
+  var lines=[].map.call(card.querySelectorAll('.form-field'),function(f){
+    var l=f.querySelector('label').textContent, el=f.querySelector('input,select,textarea');
+    return l+': '+(el.value||'-');
+  });
+  window.location.href='mailto:info@indybulkwater.com?subject='+encodeURIComponent('Commercial quote request')+'&body='+encodeURIComponent(lines.join('\n'));
+}
 var estShape='rectangle';
 function setShape(s,el){
   estShape=s;
