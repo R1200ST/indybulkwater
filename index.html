@@ -285,13 +285,13 @@ footer{background:var(--gray-900);padding:48px 5% 28px}
   <div class="services-grid">
     <div class="service-card">
       <div class="service-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg></div>
-      <h3>Construction &amp; Site Water</h3>
+      <h3><a href="/construction-water-delivery" style="color:inherit;text-decoration:none">Construction &amp; Site Water</a></h3>
       <p>Concrete mixing, subgrade compaction, hydrostatic testing, and rural cistern fills. Multi-load contracts and invoiced billing for GCs and subs.</p>
       <span class="service-tag orange">Year-round</span>
     </div>
     <div class="service-card">
       <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 3C8 3 5 6.5 5 10c0 4 4 8 7 10 3-2 7-6 7-10 0-3.5-3-7-7-7z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
-      <h3>Residential Pool Fills</h3>
+      <h3><a href="/pool-water-delivery" style="color:inherit;text-decoration:none">Residential Pool Fills</a></h3>
       <p>New installs, spring openings, or full drains. Municipal-sourced water delivered direct — filled in hours, not days.</p>
       <span class="service-tag">Most popular</span>
     </div>
@@ -351,13 +351,19 @@ footer{background:var(--gray-900);padding:48px 5% 28px}
       <div class="section-title">We Deliver to Your Site</div>
       <p class="section-sub">Serving Hamilton and Boone Counties and the Indianapolis north suburbs — residential and commercial.</p>
       <div class="area-list">
-        <div class="area-chip">Carmel</div><div class="area-chip">Fishers</div>
-        <div class="area-chip">Noblesville</div><div class="area-chip">Westfield</div>
-        <div class="area-chip">Zionsville</div><div class="area-chip">Whitestown</div>
+        <a class="area-chip" href="/carmel" style="text-decoration:none">Carmel</a><a class="area-chip" href="/fishers" style="text-decoration:none">Fishers</a>
+        <a class="area-chip" href="/noblesville" style="text-decoration:none">Noblesville</a><a class="area-chip" href="/westfield" style="text-decoration:none">Westfield</a>
+        <a class="area-chip" href="/zionsville" style="text-decoration:none">Zionsville</a><div class="area-chip">Whitestown</div>
         <div class="area-chip">Geist</div><div class="area-chip">Cicero</div>
-        <div class="area-chip">Sheridan</div><div class="area-chip">Lebanon</div>
+        <div class="area-chip">Sheridan</div><a class="area-chip" href="/lebanon" style="text-decoration:none">Lebanon</a>
       </div>
-      <p style="font-size:13px;color:var(--gray-500);margin-top:16px;line-height:1.6"><strong style="color:var(--navy)">What's included in the trip price:</strong> delivery within 15 road miles of Carmel, which typically covers Carmel, Westfield, Fishers, Zionsville, Geist, and most of Noblesville. Farther locations, such as Lebanon and the outer edges of Whitestown, Sheridan, and Cicero, add $4 per loaded mile beyond 15. We confirm any mileage charge before we schedule. Outside our area? Call &mdash; we take commercial projects case by case.</p>
+      <div style="margin-top:20px;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;font-size:13px">
+        <div style="display:grid;grid-template-columns:70px 1fr 80px;background:var(--navy);color:#fff;font-weight:600;padding:10px 14px"><span>Zone</span><span>Typical towns</span><span style="text-align:right">Per load</span></div>
+        <div style="display:grid;grid-template-columns:70px 1fr 80px;padding:10px 14px;border-top:1px solid var(--border)"><span style="font-weight:600;color:var(--navy)">1</span><span style="color:var(--gray-700)">Within 15 road miles of Carmel: Carmel, Westfield, Fishers, Zionsville, Noblesville</span><span style="text-align:right;font-weight:600;color:var(--navy)">$395</span></div>
+        <div style="display:grid;grid-template-columns:70px 1fr 80px;padding:10px 14px;border-top:1px solid var(--border);background:var(--gray-50)"><span style="font-weight:600;color:var(--navy)">2</span><span style="color:var(--gray-700)">15&ndash;25 miles: Whitestown, Cicero, Sheridan, outer Geist</span><span style="text-align:right;font-weight:600;color:var(--navy)">$445</span></div>
+        <div style="display:grid;grid-template-columns:70px 1fr 80px;padding:10px 14px;border-top:1px solid var(--border)"><span style="font-weight:600;color:var(--navy)">3</span><span style="color:var(--gray-700)">25&ndash;35 miles: Lebanon and beyond</span><span style="text-align:right;font-weight:600;color:var(--navy)">$495</span></div>
+      </div>
+      <p style="font-size:13px;color:var(--gray-500);margin-top:12px;line-height:1.6">Zone pricing applies to each load. We confirm your zone from your address before scheduling. Farther than 35 miles? Call &mdash; we take commercial projects case by case.</p>
     </div>
     <div style="background:var(--gray-100);border-radius:var(--radius-lg);border:1px solid var(--border);overflow:hidden">
       <img src="indy-bulk-water-truck.jpg" alt="Indy Bulk Water Western Star stainless water tanker" loading="lazy" style="width:100%;height:340px;object-fit:cover;display:block;border-radius:var(--radius-lg)">
@@ -383,14 +389,14 @@ footer{background:var(--gray-900);padding:48px 5% 28px}
   <div style="text-align:center">
     <div class="section-label">Pricing</div>
     <div class="section-title">One Flat Trip Charge</div>
-    <p class="section-sub" style="margin:0 auto 40px">Every delivery is a full truck trip, so every trip is one price &mdash; whether you need 500 gallons or 6,200. Includes water, delivery, and up to 300ft of hose reach within 15 miles of Carmel.</p>
+    <p class="section-sub" style="margin:0 auto 40px">Every delivery is a full truck trip, so every trip is one price &mdash; whether you need 500 gallons or 6,200. Includes water, delivery, and up to 300ft of hose reach. The price per load depends on your delivery zone.</p>
   </div>
   <div class="pricing-grid" style="max-width:760px;margin-left:auto;margin-right:auto">
     <div class="price-card featured">
       <div class="popular-badge">Flat rate</div>
       <div class="price-label">Residential</div><div class="price-name">Trip Charge</div>
       <div class="price-desc">Pool fills, vinyl liner installs, spring openings, top-offs, ponds</div>
-      <div class="price-amount">$395 <span>/ trip</span></div><div class="price-note">Any volume up to 6,200 gallons</div>
+      <div class="price-amount">$395 <span>/ trip</span></div><div class="price-note">Zone 1 &middot; any volume up to 6,200 gallons</div>
       <ul class="price-features"><li>Municipal-sourced water</li><li>Multi-load scheduling</li><li>Flexible scheduling</li><li>SMS &amp; email confirmation</li></ul>
     </div>
     <div class="price-card commercial-card">
@@ -401,7 +407,7 @@ footer{background:var(--gray-900);padding:48px 5% 28px}
       <ul class="price-features"><li>Year-round availability</li><li>Multi-load contracts</li><li>Net 30 invoiced billing</li><li>Priority scheduling</li><li>Written quote provided</li></ul>
     </div>
   </div>
-  <p style="text-align:center;font-size:13px;color:var(--gray-500);margin-top:20px">Same price for any volume up to 6,200 gallons. Beyond 15 miles of Carmel: $4 per loaded mile. Most residential pools need 2-5 loads. Commercial volume pricing on 6+ load contracts.</p>
+  <p style="text-align:center;font-size:13px;color:var(--gray-500);margin-top:20px">Price is per load, by delivery zone: Zone 1 (within 15 road miles of Carmel) $395 &middot; Zone 2 (15&ndash;25 miles) $445 &middot; Zone 3 (25&ndash;35 miles) $495. See the <a href="#area" style="color:var(--blue)">zone map</a>. Most residential pools need 2-5 loads. Commercial volume pricing on 6+ load contracts.</p>
 </section>
 
 <section id="estimator" style="background:var(--white);border-top:1px solid var(--border)">
@@ -438,6 +444,14 @@ footer{background:var(--gray-900);padding:48px 5% 28px}
         <label style="font-size:12px;font-weight:500;color:var(--gray-700);display:block;margin-bottom:4px">Fill level: <span id="est-fill-label">100% - full pool</span></label>
         <input type="range" id="est-fillpct" min="10" max="100" value="100" step="10" oninput="estUpdateFill();estCalc()" style="width:100%">
       </div>
+      <div style="margin-bottom:20px">
+        <label style="font-size:12px;font-weight:500;color:var(--gray-700);display:block;margin-bottom:4px">Delivery zone</label>
+        <select id="est-zone" onchange="estCalc()" style="width:100%;border:1px solid var(--gray-300);border-radius:8px;padding:10px 13px;font-size:14px;font-family:inherit;color:var(--gray-900);background:var(--white)">
+          <option value="395">Zone 1 &mdash; Carmel, Westfield, Fishers, Zionsville, Noblesville ($395/load)</option>
+          <option value="445">Zone 2 &mdash; Whitestown, Cicero, Sheridan, outer Geist ($445/load)</option>
+          <option value="495">Zone 3 &mdash; Lebanon and 25&ndash;35 miles ($495/load)</option>
+        </select>
+      </div>
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px">
         <div style="background:var(--blue-pale);border-radius:var(--radius);padding:14px 16px"><div style="font-size:11px;font-weight:600;color:var(--blue);text-transform:uppercase;letter-spacing:0.8px;margin-bottom:4px">Gallons needed</div><div style="font-size:22px;font-weight:600;color:var(--navy)" id="est-gallons">19,400</div></div>
         <div style="background:var(--blue-pale);border-radius:var(--radius);padding:14px 16px"><div style="font-size:11px;font-weight:600;color:var(--blue);text-transform:uppercase;letter-spacing:0.8px;margin-bottom:4px">Loads needed</div><div style="font-size:22px;font-weight:600;color:var(--navy)" id="est-loads">4</div></div>
@@ -449,7 +463,7 @@ footer{background:var(--gray-900);padding:48px 5% 28px}
       </div>
       <p id="est-note" style="font-size:12px;color:var(--gray-500);margin-bottom:16px;text-align:center"></p>
       <a href="#book" class="btn-primary" style="display:flex;justify-content:center;text-decoration:none;background:var(--blue);color:#fff">Book Your Delivery &rarr;</a>
-      <p style="font-size:11px;color:var(--gray-500);text-align:center;margin-top:8px">Estimates assume a standard tapered pool floor and delivery within 15 miles of Carmel. Actual volume may vary +/-10%; mileage beyond 15 miles is $4/loaded mile.</p>
+      <p style="font-size:11px;color:var(--gray-500);text-align:center;margin-top:8px">Estimates assume a standard tapered pool floor. Actual volume may vary +/-10%. Zone price applies to each load; we confirm your zone before scheduling.</p>
     </div>
   </div>
 </section>
@@ -475,7 +489,7 @@ var faqs=[
   {q:"Do you handle commercial and construction projects?",a:"Yes - commercial is a core part of what we do. We supply site water for concrete mixing, subgrade compaction, hydrostatic testing, cistern fills, and large-scale pond fills. We offer multi-load contracts, Net 30 invoiced billing, and priority scheduling for GCs, subs, and municipalities. Request a quote through the commercial form above and we'll respond within 2 business hours."},
   {q:"Can you invoice our company rather than requiring payment on delivery?",a:"Yes. Commercial accounts can be set up with Net 30 invoiced billing. Contact us to establish an account before your first delivery. We'll provide a written quote and confirmation for every job."},
   {q:"What's the minimum order for a commercial delivery?",a:"One load (up to 6,200 gallons). Commercial work is quoted per project based on volume, distance, and water-quality requirements, with volume pricing on contracts of 6 or more loads."},
-  {q:"Why is a partial load the same price as a full load?",a:"Because the cost of a delivery is the trip, not the water. The truck, fuel, driver, and time are the same whether we deliver 500 gallons or 6,200. Every delivery is $395 within 15 miles of Carmel, so if you're on the fence about how much you need, fill up."},
+  {q:"Why is a partial load the same price as a full load?",a:"Because the cost of a delivery is the trip, not the water. The truck, fuel, driver, and time are the same whether we deliver 500 gallons or 6,200. Every load is one flat price for your zone ($395 within 15 miles of Carmel), so if you're on the fence about how much you need, fill up."},
   {q:"Why not just use my garden hose?",a:"A standard garden hose flows about 6 gallons per minute - that's 360 gallons per hour. A typical 15,000-gallon pool would take over 40 hours to fill. With our truck you get 6,200 gallons delivered in one shot. Most pools are filled in a single day."},
   {q:"Where does the water come from?",a:"We fill exclusively from local municipal water supplies, and deliver in a stainless steel, food-grade tank that carries water only."},
   {q:"How soon can I swim after a fill?",a:"Municipal-sourced water usually needs less adjustment than well water, so many pools are ready within a day. Always test and balance your pH and chlorine before swimming."},
@@ -523,15 +537,18 @@ function toggleFaq(i,btn){
     <div class="footer-col">
       <h4>Commercial</h4>
       <a href="#commercial">Get a Quote</a>
-      <a href="#commercial">Concrete &amp; Compaction</a>
-      <a href="#commercial">Hydrostatic Testing</a>
-      <a href="#commercial">Pond &amp; Retention</a>
+      <a href="/construction-water-delivery">Construction Water</a>
+      <a href="/lebanon">Lebanon / LEAP District</a>
+      <a href="/westfield">Westfield</a>
     </div>
     <div class="footer-col">
       <h4>Residential</h4>
-      <a href="#services">Pool Fills</a>
-      <a href="#services">Pond Fills</a>
+      <a href="/pool-water-delivery">Pool Water Delivery</a>
       <a href="#estimator">Pool Calculator</a>
+      <a href="/carmel">Carmel</a>
+      <a href="/fishers">Fishers</a>
+      <a href="/zionsville">Zionsville</a>
+      <a href="/noblesville">Noblesville</a>
     </div>
     <div class="footer-col">
       <h4>Contact</h4>
@@ -586,7 +603,7 @@ function estCalc(){
   var fullLoads=Math.floor(gal/6200);
   var remainder=gal%6200;
   var totalLoads=fullLoads+(remainder>0?1:0);
-  var cost=totalLoads*395;
+  var cost=totalLoads*(parseInt(document.getElementById('est-zone').value)||395);
   document.getElementById('est-gallons').textContent=gal.toLocaleString();
   document.getElementById('est-loads').textContent=totalLoads;
   document.getElementById('est-cost').textContent='$'+cost.toLocaleString();
